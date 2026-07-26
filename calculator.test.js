@@ -6,3 +6,10 @@ test('it should return 0 when passed an empty string', () =>{
     const expected = 0;
     expect(result).toBe(expected);
 })
+
+test('it should return the number itself when passed a single value', () =>{
+    const result = add("1");
+    const expected = 1;
+    expect(result).toBe(expected);
+})
+
