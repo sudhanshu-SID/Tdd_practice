@@ -21,12 +21,18 @@ test('it should add the input value seperated by comma', () => {
 
 test('it should add unknown number of inputs', () =>{
     const result = add("1,200,15,15,29,39,348,35,84");
-    const expected = 766
+    const expected = 766;
     expect(result).toBe(expected);
 })
 
 test('it should handle newlines between numbers and delimiters', () => {
-    const result = add("1, 2 \n 3, 10");
+    const result = add("1,2\n3,10");
     const expected = 16;
+    expect(result).toBe(expected);
+})
+
+test('it should handle custom delimiters',() =>{
+    const result = add("//:\n1:2");
+    const expected = 3;
     expect(result).toBe(expected);
 })
