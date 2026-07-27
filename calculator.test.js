@@ -19,3 +19,8 @@ test('it should add the input value seperated by comma', () => {
     expect(result).toBe(expected);
 })
 
+test('it should add unknown number of inputs', () =>{
+    const result = add("1,200,15,15,29,39,348,35,84");
+    const expected = 766
+    expect(result).toBe(expected);
+})
