@@ -13,3 +13,9 @@ test('it should return the number itself when passed a single value', () =>{
     expect(result).toBe(expected);
 })
 
+test('it should add the input value seperated by comma', () => {
+    const result = add ("1,2");
+    const expected = 3;
+    expect(result).toBe(expected);
+})
+
