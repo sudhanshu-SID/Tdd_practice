@@ -24,3 +24,9 @@ test('it should add unknown number of inputs', () =>{
     const expected = 766
     expect(result).toBe(expected);
 })
+
+test('it should handle newlines between numbers and delimiters', () => {
+    const result = add("1, 2 \n 3, 10");
+    const expected = 16;
+    expect(result).toBe(expected);
+})
